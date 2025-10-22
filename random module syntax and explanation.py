@@ -34,7 +34,9 @@ print(value)# the k value is that decides how many times we want to pick the ran
 
 lst = ['hello','hi','fuckyou','hmm','fuck']
 value = random.choice(lst,lst1 = [18,18,5], k = 10)        
-print(value)  '''the another lst in the argument is used like a propability of displaying the elements in the
+print(value)  
+
+'''the another lst in the argument is used like a propability of displaying the elements in the
 list and based on the value the elements in the list are displayed that number of times'''
 
 
